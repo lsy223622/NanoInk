@@ -4,6 +4,10 @@
 
 NanoInk is a personal ESP32 e-paper information terminal for a daily class schedule, weather, time, battery voltage and a TOTP code. It combines a DS3231 clock, a locally cached timetable and periodic deep sleep.
 
+<p align="center">
+  <img src="docs/images/nanoink-hardware.jpg" alt="NanoInk ESP32 e-paper terminal in 3D-printed enclosure" width="680">
+</p>
+
 ## Hardware and operation
 
 The Arduino board selection is **ESP32 Dev Module** (`esp32:esp32:esp32`). The display driver is GxEPD2 `GxEPD2_213_BN`, with a rotated 250 × 128 drawing area. Verify the physical panel matches this driver before connecting it.
