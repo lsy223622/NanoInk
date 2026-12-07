@@ -4,6 +4,10 @@
 
 NanoInk 是一个个人 ESP32 电子纸信息终端，用于显示日常课程表、天气、时间、电池电压和 TOTP 动态验证码。它结合了 DS3231 时钟、本地缓存的课程表和周期性深度睡眠。
 
+<p align="center">
+  <img src="docs/images/nanoink-hardware.jpg" alt="NanoInk ESP32 电子纸信息终端实机照片" width="680">
+</p>
+
 ## 硬件与运行方式
 
 Arduino IDE 中的开发板选项为 **ESP32 Dev Module**（`esp32:esp32:esp32`）。显示驱动使用 GxEPD2 `GxEPD2_213_BN`，绘图区旋转后为 250 × 128。连接之前请确认实际电子纸面板与该驱动匹配。
